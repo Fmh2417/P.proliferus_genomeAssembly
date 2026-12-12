@@ -1,0 +1,1 @@
+orthofinder -f pep5/primary_transcripts/ -M msa -S diamond -T iqtree -t 20 -a 15 -o /path/to/project/genome_adj/15_OrthoFinder/OrthoFinder_out5
